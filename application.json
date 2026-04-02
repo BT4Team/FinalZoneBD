@@ -1,0 +1,15 @@
+{
+  "_comment": "Host this file at your GitHub repo and set CONFIG_URL in MainActivity.java",
+
+  "version_code": 1,
+  "version_name": "1.0.0",
+
+  "force_update": false,
+  "update_title": "New Update Available! 🎉",
+  "update_message": "A new version of FinalZone BD is available. Please update for the best experience.",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.finalzone.bd",
+
+  "maintenance": false,
+  "maintenance_title": "Under Maintenance 🔧",
+  "maintenance_message": "We are currently performing scheduled maintenance.\nWe'll be back shortly. Thank you for your patience!"
+}
